@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REWIND — Vidhi Verma | A Career in Motion</title>
+  <meta name="description" content="REWIND is Vidhi Verma’s cassette-inspired portfolio: Side A is the work — brand architecture, product launches, campaigns and events. Side B is her story. Press play. Explore the work.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="REWIND — A Career in Motion · Vidhi Verma">
+  <meta property="og:description" content="Press play. Explore the work. Brand / Creative / Campaigns on Side A — Ideas / Experiences / What’s Next on Side B.">
+  <meta name="theme-color" content="#702D42">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=IBM+Plex+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#tracklist">Skip to the tracklist</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" id="logoHome">
+      <span class="logo-mark" aria-hidden="true">▶</span>
+      <span class="logo-text">REWIND <em>by Vidhi Verma</em></span>
+    </a>
+    <nav class="side-nav" aria-label="Playlist navigation">
+      <button type="button" class="side-link is-active" data-side="a" aria-current="page">SIDE A · THE WORK</button>
+      <button type="button" class="side-link" data-side="b">SIDE B · MY STORY</button>
+      <a class="nav-cv" href="Vidhi-Verma-CV.pdf" download>↓ CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO + CASSETTE ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="mono-label">A career in motion · Bengaluru, India</p>
+      <h1 class="mega">REWIND<span class="mega-dot">.</span></h1>
+      <p class="hero-serif">a career in motion</p>
+      <p class="hero-tagline">“Press play. Explore the work.”</p>
+      <p class="hero-lead">I’m <strong>Vidhi Verma</strong> — a brand and marketing professional turning ideas into brands, stories into campaigns and concepts into experiences. Flip the tape: one side is the work, the other is the story behind it.</p>
+      <div class="hero-actions">
+        <button type="button" class="btn btn-burgundy" id="heroPlayBtn">▶&nbsp; Press play — hear the reels</button>
+        <button type="button" class="btn btn-outline" data-go-side="b">Flip to Side B →</button>
+      </div>
+      <p class="hero-hint">Tip: drag a reel sideways to skip tracks. Buttons work too — no audition required.</p>
+    </div>
+
+    <div class="cassette-zone">
+      <div class="cassette" id="cassette">
+        <span class="screw s-tl" aria-hidden="true"></span><span class="screw s-tr" aria-hidden="true"></span>
+        <span class="screw s-bl" aria-hidden="true"></span><span class="screw s-br" aria-hidden="true"></span>
+
+        <div class="cassette-label">
+          <div class="label-top">
+            <p class="label-name">VIDHI&nbsp;VERMA</p>
+            <p class="label-side" id="sideIndicator">SIDE&nbsp;A</p>
+          </div>
+
+          <div class="cassette-window" id="reelWindow" title="Drag sideways to skip tracks">
+            <div class="tape-path" aria-hidden="true"></div>
+            <div class="reel reel-left" aria-hidden="true"><span class="reel-hub"></span></div>
+            <div class="reel reel-right" aria-hidden="true"><span class="reel-hub"></span></div>
+            <p class="window-caption">CHROME · 90&nbsp;·&nbsp;NORMAL POSITION</p>
+          </div>
+
+          <div class="label-stripes">
+            <p><strong>SIDE A</strong> — BRAND / CREATIVE / CAMPAIGNS</p>
+            <p><strong>SIDE B</strong> — IDEAS / EXPERIENCES / WHAT’S NEXT</p>
+          </div>
+        </div>
+
+        <div class="cassette-counter" aria-label="Tape counter">
+          <span class="led" id="tapeLed" aria-hidden="true"></span>
+          <span class="counter-time" id="tapeTime">00:00</span>
+          <span class="counter-label">TAPE COUNTER</span>
+        </div>
+
+        <div class="cassette-bottom" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="cassette-note">handmade mixtape, side one of many ✎</p>
+      </div>
+
+      <div class="cassette-controls" role="group" aria-label="Cassette controls">
+        <button type="button" class="ctl-btn" id="prevTrackBtn" aria-label="Previous track">⏮</button>
+        <button type="button" class="ctl-btn ctl-play" id="playToggleBtn" aria-pressed="false" aria-label="Play tape">▶</button>
+        <button type="button" class="ctl-btn" id="nextTrackBtn" aria-label="Next track">⏭</button>
+        <button type="button" class="ctl-btn ctl-flip" id="flipSideBtn">⇄ Flip side</button>
+        <button type="button" class="ctl-btn ctl-mix" id="introMixBtn">♪ Intro mix</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIDE A : THE WORK ================= -->
+<section class="view" id="sideA" aria-label="Side A — the work">
+  <div class="container">
+
+    <div class="mix-card" id="introMix">
+      <div class="mix-copy">
+        <p class="mono-label">Track 00 · Audio introduction</p>
+        <h2>SIDE A — <span class="serif-accent">THE INTRO MIX</span></h2>
+        <p>A short hello: who I am, the launches and campaigns behind me, and the brand work I’m hungry for next. Hit play, no autoplay, ever.</p>
+      </div>
+      <div class="mix-player">
+        <audio id="introAudio" preload="none">
+          <source src="audio/intro-mix.mp3" type="audio/mpeg">
+        </audio>
+        <button type="button" class="mix-play" id="mixPlayBtn" aria-pressed="false" aria-label="Play intro mix">▶</button>
+        <div class="mix-body">
+          <div class="mix-progress" aria-hidden="true"><span id="mixProgressFill"></span></div>
+          <p class="mix-times"><span id="mixCurrent">0:00</span> / <span id="mixDuration">1:37</span></p>
+          <p class="mix-status" id="mixStatus" role="status">Press play, narrated in Vidhi’s own cloned voice.</p>
+        </div>
+      </div>
+      <details class="transcript">
+        <summary>Read the transcript</summary>
+        <p class="transcript-hint">Follow along: the current word lights up as it is spoken.</p>
+        <p id="transcriptText">“Hi, I’m Vidhi Verma, a brand and marketing professional based in Bengaluru. I turn ideas into brands, stories into campaigns and concepts into experiences. Most recently at Liminal Custody, I owned brand positioning and integrated content strategy across three entities, launched Liminal Prime from zero to one, and marketed more than fifteen global events. Before that, at Resourcifi, I paired market and competitor research with creative development and executive storytelling. I love the full process, understanding the audience, finding the story, building the idea, and making sure it shows up beautifully everywhere it needs to. I’m interested in ambitious consumer brands where brand thinking and creative execution grow together. And I mean that honestly. The best ideas usually arrive when you stop forcing them. Bengaluru traffic taught me patience, but curiosity taught me everything else. Have you ever taken a wrong turn and found your new favourite cafe, bookstore, or street? That small detour, that is where memorable stories begin. A brand is not just a logo. It is a promise, repeated until people believe it. Launch day is exciting, a little nerve wracking, and honestly my favourite kind of chaos. My job is to turn research into a story, and a story into something people actually feel. Listen first. Find the insight. Then make it impossible to ignore. If this sounds like your kind of work, I would genuinely love to talk. Thank you for listening.”</p>
+      </details>
+    </div>
+
+    <div class="tracklist-head" id="tracklist">
+      <p class="mono-label">SIDE A · plays best loud</p>
+      <h2>THE TRACKLIST</h2>
+      <p class="section-note">Seven tracks. Click any track for the visuals, the receipts, and what I actually did.</p>
+    </div>
+
+    <ol class="tracklist" id="trackListEl">
+      <li><button type="button" class="track-row" data-case="custody"><span class="track-no">A1</span><span class="track-main"><strong>Liminal Custody</strong><small>Brand architecture &amp; positioning</small></span><span class="track-meta">2026 · 3 entities · 4 regions</span><span class="track-arrow" aria-hidden="true">→</span></button></li>
+      <li><button type="button" class="track-row" data-case="prime"><span class="track-no">A2</span><span class="track-main"><strong>Liminal Prime</strong><small>Product launch — zero to one</small></span><span class="track-meta">823 contacts · 46.3% opens</span><span class="track-arrow" aria-hidden="true">→</span></button></li>
+      <li><button type="button" class="track-row" data-case="campaigns"><span class="track-no">A3</span><span class="track-main"><strong>Integrated Product Campaigns</strong><small>TRON Advantage · Fee Optimizer · Release 29</small></span><span class="track-meta">3 launches · 5 channels</span><span class="track-arrow" aria-hidden="true">→</span></button></li>
+      <li><button type="button" class="track-row" data-case="events"><span class="track-no">A4</span><span class="track-main"><strong>Global Events &amp; Experiences</strong><small>TOKEN2049 · Consensus · Point Zero · Taiwan Summit</small></span><span class="track-meta">15+ conferences</span><span class="track-arrow" aria-hidden="true">→</span></button></li>
+      <li><button type="button" class="track-row" data-case="social"><span class="track-no">A5</span><span class="track-main"><strong>Social Media &amp; Creative Execution</strong><small>LinkedIn · X — carousels, GIFs, promos, short-form video</small></span><span class="track-meta">90,223 followers · +172% engagement</span><span class="track-arrow" aria-hidden="true">→</span></button></li>
+      <li><button type="button" class="track-row" data-case="resourcifi"><span class="track-no">A6</span><span class="track-main"><strong>Resourcifi</strong><small>Market research becomes brand communication</small></span><span class="track-meta">Research → positioning → creative</span><span class="track-arrow" aria-hidden="true">→</span></button></li>
+      <li><button type="button" class="track-row track-special" data-case="lab"><span class="track-no">★07</span><span class="track-main"><strong>Track 07 — The Next Big Idea</strong><small>THE CITY, UNFILTERED — a speculative Simple Energy concept</small></span><span class="track-meta">Independent concept</span><span class="track-arrow" aria-hidden="true">→</span></button></li>
+    </ol>
+    <p class="tracklist-note">Visuals marked “reconstructed” are editorial mockups built for this portfolio — original internal/confidential assets aren’t shown.</p>
+  </div>
+</section>
+
+<!-- ================= SIDE B : MY STORY ================= -->
+<section class="view" id="sideB" aria-label="Side B — my story" hidden>
+  <div class="container">
+    <p class="mono-label">SIDE B · the liner notes</p>
+    <h2 class="view-title">MY STORY, <span class="serif-accent">condensed.</span></h2>
+
+    <div class="story-grid">
+      <div class="story-col">
+        <p class="story-lead">I’m a brand and marketing professional who loves turning ideas into brands, stories into campaigns and concepts into experiences. I enjoy the whole creative process, understanding the audience, finding the story, developing the idea, and bringing it to life across channels and teams.</p>
+        <p class="story-sub">Science-trained (biotechnology + biomanagement), research-grounded, and happiest where strategy meets creative execution — positioning, launches, events and always-on content included.</p>
+
+        <h3 class="sub-head">Experience</h3>
+        <ol class="mini-timeline">
+          <li><span class="mt-date">2026</span><div><strong>Liminal Custody</strong><small>Social Media Consultant (Contract) · Bengaluru</small><p>Positioning &amp; guidelines across 3 entities; Liminal Prime 0-to-1 launch; 15+ global events; community to 90,223 followers.</p></div></li>
+          <li><span class="mt-date">2024–25</span><div><strong>Resourcifi Inc.</strong><small>Market Research Specialist · Noida</small><p>Competitor benchmarking turned into messaging, calendars, collateral and executive decks.</p></div></li>
+          <li><span class="mt-date">2022</span><div><strong>Randstad Sourceright — Google Project</strong><small>Operations Specialist · Gurugram</small><p>End-to-end programme coordination; 100+ candidate pipeline; KPI dashboards (turnaround, conversion, SLA).</p></div></li>
+          <li><span class="mt-date">2021–22</span><div><strong>Unimrkt Healthcare</strong><small>Market Research Intern · India</small><p>Primary &amp; secondary research, competitor analysis and client-ready reporting.</p></div></li>
+        </ol>
+
+        <h3 class="sub-head">Education</h3>
+        <div class="edu-lines">
+          <p><strong>Master’s in Biomanagement</strong> — i3L, Indonesia (2021–2024)<br><span>Exchange: FHNW, Switzerland — International Management</span></p>
+          <p><strong>B.Sc. (Hons.) Biotechnology</strong> — Graphic Era Deemed University (2018–2021) · CGPA 9.01/10</p>
+        </div>
+      </div>
+
+      <div class="story-col">
+        <h3 class="sub-head">What I do</h3>
+        <div class="cap-lines">
+          <p><span>Brand</span> positioning, architecture, guidelines, tone of voice, storytelling, executive advocacy</p>
+          <p><span>Campaigns</span> integrated marketing, GTM, product launches, multi-channel execution, battlecards</p>
+          <p><span>Creative</span> concepts, collateral, content &amp; social strategy, short-form video, LinkedIn/X</p>
+          <p><span>Events &amp; ops</span> event marketing, stakeholder coordination, research, KPI tracking</p>
+        </div>
+
+        <h3 class="sub-head">Tools</h3>
+        <ul class="tool-chips">
+          <li>Canva Pro</li><li>Adobe Express</li><li>Google Analytics</li><li>Google Sheets</li><li>Pendo</li><li>Claude</li><li>NotebookLM</li><li>Jira</li><li>Asana</li><li>Trello</li><li>Notion</li><li>Slack</li>
+        </ul>
+
+        <div class="contact-card-b">
+          <p class="mono-label">Drop the needle</p>
+          <h3>Let’s talk brands.</h3>
+          <p class="contact-line"><a href="mailto:vidhiverma36@gmail.com">vidhiverma36@gmail.com</a></p>
+          <p class="contact-line"><a href="https://www.linkedin.com/in/vidhieie" target="_blank" rel="noopener">linkedin.com/in/vidhieie ↗</a></p>
+          <p class="contact-line muted">+91 87557 51039 · Bengaluru, India</p>
+          <div class="contact-actions">
+            <a class="btn btn-burgundy" href="mailto:vidhiverma36@gmail.com?subject=Let%27s%20talk%20brands">Email Vidhi</a>
+            <a class="btn btn-outline" href="Vidhi-Verma-CV.pdf" download>Download CV ↓</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= CASE DRAWER ================= -->
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="caseDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+  <button type="button" class="drawer-close" id="drawerClose" aria-label="Close case study">✕ Close</button>
+
+  <div class="case-detail" data-detail="custody">
+    <p class="mono-label">Track A1 · 2026 · Brand systems</p>
+    <h3 id="drawerTitle">LIMINAL CUSTODY</h3>
+    <p class="detail-sub">Brand architecture &amp; positioning</p>
+    <figure class="detail-visual vis-arch">
+      <div class="arch-top"><div class="arch-node"><strong>LIMINAL CUSTODY</strong><span>infrastructure</span></div><div class="arch-node"><strong>LIMINAL PRIME</strong><span>products</span></div><div class="arch-node"><strong>CHAINBERG</strong><span>ecosystem</span></div></div>
+      <div class="arch-bar">SHARED SYSTEM · GUIDELINES · TONE OF VOICE · MESSAGING</div>
+      <figcaption>Reconstructed architecture visualisation.</figcaption>
+    </figure>
+    <dl class="detail-dl">
+      <div><dt>My role</dt><dd>Social Media Consultant (Contract) — owned positioning, guidelines and integrated content strategy across three entities (APAC, MENA, Central Asia, Africa).</dd></div>
+      <div><dt>What I built</dt><dd>Company-wide B2B Tone of Voice Playbook · 24-executive advocacy programme · 6 ICP landing pages · buyer guides, sales decks &amp; battlecards · <em>Liminal Compass</em> intelligence series.</dd></div>
+      <div><dt>Outcome</dt><dd>One reusable brand system — shared voice up top, entity-specific stories underneath.</dd></div>
+    </dl>
+  </div>
+
+  <div class="case-detail" data-detail="prime" hidden>
+    <p class="mono-label">Track A2 · 2026 · Product launch</p>
+    <h3>LIMINAL PRIME</h3>
+    <p class="detail-sub">Zero to one — eOTC · White-Glove OTC · Bridge</p>
+    <figure class="detail-visual vis-launch">
+      <div class="launch-announce"><p class="mono-label">Launch announcement</p><p class="launch-big">INTRODUCING<br>LIMINAL PRIME</p></div>
+      <div class="launch-chips"><span><strong>823</strong> institutional contacts</span><span><strong>46.3%</strong> email open rate</span></div>
+      <figcaption>Reconstructed launch visualisation — original assets confidential.</figcaption>
+    </figure>
+    <dl class="detail-dl">
+      <div><dt>The problem</dt><dd>A complex institutional product with zero borrowed awareness. First impressions had to earn trust.</dd></div>
+      <div><dt>My role</dt><dd>Core launch messaging, targeted campaigns, email + landing-page communication, multi-channel storytelling.</dd></div>
+      <div><dt>Outcome</dt><dd><strong>823 institutional contacts reached · 46.3% email open rate.</strong></dd></div>
+    </dl>
+  </div>
+
+  <div class="case-detail" data-detail="campaigns" hidden>
+    <p class="mono-label">Track A3 · 2026 · Integrated campaigns</p>
+    <h3>PRODUCT CAMPAIGNS</h3>
+    <p class="detail-sub">One proposition, every format</p>
+    <figure class="detail-visual vis-campaigns">
+      <div class="ticket-row"><span>TRON<br>ADVANTAGE</span><span>FEE<br>OPTIMIZER</span><span>RELEASE<br>29</span></div>
+      <ul class="format-chips"><li>Email sequences</li><li>Landing pages</li><li>Product storytelling</li><li>Pendo in-app guides</li><li>LinkedIn</li></ul>
+      <figcaption>Format map reconstructed from the deliverables list.</figcaption>
+    </figure>
+    <dl class="detail-dl">
+      <div><dt>My role</dt><dd>Coordinated integrated multi-channel campaigns for TRON Advantage, Fee Optimizer and Release 29.</dd></div>
+      <div><dt>Approach</dt><dd>Proposition fixed; expression adapts — email argues, landing proves, in-app shows, LinkedIn announces.</dd></div>
+      <div><dt>Outcome</dt><dd>Coordinated launches delivered across all three products. (No performance figures claimed where source material provides none.)</dd></div>
+    </dl>
+  </div>
+
+  <div class="case-detail" data-detail="events" hidden>
+    <p class="mono-label">Track A4 · 2026 · Events</p>
+    <h3>GLOBAL EVENTS</h3>
+    <p class="detail-sub">15+ stages, end-to-end marketing</p>
+    <figure class="detail-visual vis-events">
+      <div class="mini-posters"><span class="mp mp-sg"><small>SINGAPORE</small><strong>TOKEN2049</strong></span><span class="mp mp-mia"><small>MIAMI</small><strong>CONSENSUS</strong></span><span class="mp mp-zur"><small>ZURICH</small><strong>POINT ZERO</strong></span><span class="mp mp-tpe"><small>TAIWAN</small><strong>LEADERS SUMMIT</strong></span></div>
+      <figcaption>Editorial poster reconstructions — my work was the marketing &amp; coordination around each event.</figcaption>
+    </figure>
+    <dl class="detail-dl">
+      <div><dt>My role</dt><dd>End-to-end event marketing, promotions and stakeholder coordination. (Marketing ownership — not event production.)</dd></div>
+      <div><dt>Outcome</dt><dd><strong>15+ global conferences</strong> marketed across Singapore, Miami, Zurich, Taiwan and beyond.</dd></div>
+    </dl>
+  </div>
+
+  <div class="case-detail" data-detail="social" hidden>
+    <p class="mono-label">Track A5 · 2026 · Social &amp; creative</p>
+    <h3>SOCIAL EXECUTION</h3>
+    <p class="detail-sub">LinkedIn · X — always-on creative</p>
+    <figure class="detail-visual vis-metrics">
+      <div class="metric-cells">
+        <div><strong><span class="counter" data-count="90223">0</span></strong><span>followers</span></div>
+        <div><strong>+<span class="counter" data-count="172">0</span>%</strong><span>engagement</span></div>
+        <div><strong><span class="counter" data-count="32.8" data-decimals="1">0</span>k+</strong><span>impressions (32,800+)</span></div>
+        <div><strong>+<span class="counter" data-count="51">0</span>%</strong><span>impressions</span></div>
+        <div><strong><span class="counter" data-count="13.71" data-decimals="2">0</span>%</strong><span>avg. engagement</span></div>
+      </div>
+      <figcaption>Figures exactly as reported in Vidhi’s CV.</figcaption>
+    </figure>
+    <dl class="detail-dl">
+      <div><dt>What I made</dt><dd>Carousels, statics, GIFs, event promos and short-form video — one voice (Tone of Voice Playbook), many formats.</dd></div>
+      <div><dt>Outcome</dt><dd>Community scaled to <strong>90,223 followers</strong> with <strong>51% higher impressions</strong> and <strong>172% higher engagement</strong>.</dd></div>
+    </dl>
+  </div>
+
+  <div class="case-detail" data-detail="resourcifi" hidden>
+    <p class="mono-label">Track A6 · Dec 2024 – Jul 2025 · Noida</p>
+    <h3>RESOURCIFI</h3>
+    <p class="detail-sub">Research becomes communication</p>
+    <figure class="detail-visual vis-flow">
+      <div class="flow-line"><span><strong>RESEARCH</strong><small>competitor benchmarking</small></span><i>→</i><span><strong>INSIGHT</strong><small>where rivals sound alike</small></span><i>→</i><span><strong>POSITIONING</strong><small>a story worth telling</small></span><i>→</i><span><strong>CREATIVE</strong><small>calendars, collateral, decks</small></span></div>
+      <figcaption>Process visualisation of the research-to-creative workflow.</figcaption>
+    </figure>
+    <dl class="detail-dl">
+      <div><dt>My role</dt><dd>Market Research Specialist — tech/software research, LinkedIn/X calendars &amp; copy, creative development with designers, executive decks.</dd></div>
+      <div><dt>Outcome</dt><dd>Competitor insights fed directly into messaging and campaign recommendations. (No numerical results claimed.)</dd></div>
+    </dl>
+  </div>
+
+  <div class="case-detail" data-detail="lab" hidden>
+    <p class="mono-label">Track ★07 · Independent concept · Speculative</p>
+    <h3>THE CITY, UNFILTERED</h3>
+    <p class="detail-sub">A speculative campaign for Simple Energy — not commissioned or executed by Simple Energy</p>
+    <figure class="detail-visual vis-lab">
+      <div class="lab-mini-poster"><p class="mono-label">Simple One · Concept</p><p class="lab-mini-big">THE CITY,<br><em>unfiltered.</em></p><p>“Take the route you didn’t plan.”</p></div>
+      <svg viewBox="0 0 520 170" role="img" aria-label="Route map from a Simple store past a café, bookstore and music venue" class="lab-mini-map">
+        <rect width="520" height="170" rx="10" fill="#49372F"/>
+        <path d="M55 140 C 140 80, 200 120, 270 70 S 420 30, 470 24" fill="none" stroke="#E9D99B" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">
+          <circle cx="55" cy="140" r="9" fill="#AFC5D2"/><text x="55" y="162" fill="#F5F0E6" text-anchor="middle">STORE</text>
+          <circle cx="255" cy="78" r="8" fill="#E9D99B"/><text x="255" y="60" fill="#E9D99B" text-anchor="middle">CAFÉ</text>
+          <circle cx="375" cy="42" r="8" fill="#F5F0E6"/><text x="375" y="24" fill="#F5F0E6" text-anchor="middle">BOOKS</text>
+          <circle cx="470" cy="24" r="9" fill="#702D42"/><text x="470" y="48" fill="#F5F0E6" text-anchor="middle">MUSIC</text>
+        </g>
+      </svg>
+      <figcaption>Key visual + route map for the speculative concept.</figcaption>
+    </figure>
+    <dl class="detail-dl">
+      <div><dt>The idea</dt><dd>Urban mobility as discovery: unexpected places, local culture and neighbourhoods — found by riding, not filtered through a feed.</dd></div>
+      <div><dt>The system</dt><dd>Key visual &amp; posters · short film · social route cards · creator detours · café/bookstore/music partnerships · store-starting experiential rides · test-ride stories.</dd></div>
+      <div><dt>How it would be measured</dt><dd>Proposed indicators only: test-ride bookings, activation participation, QR scans, UGC &amp; sentiment.</dd></div>
+    </dl>
+  </div>
+</aside>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <p>▶ REWIND — © <span id="year"></span> Vidhi Verma · Bengaluru</p>
+    <p class="footer-note">Side A’s Track 07 is independent speculative work, not commissioned by Simple Energy. Reconstructed visuals are labelled.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

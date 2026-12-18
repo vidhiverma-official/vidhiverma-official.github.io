@@ -1,0 +1,4 @@
+{
+  "ready": true,
+  "note": "ready=true: intro-mix.mp3 is present (approx. 97 seconds). It is Vidhi's own ElevenLabs instant voice clone recording (generated 2026-12-18, downloaded as MP3 128 kbps), as provided by Vidhi. To replace it, drop a new recording at the same path (or update the <source> in index.html)."
+}
